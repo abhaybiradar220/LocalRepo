@@ -1,0 +1,4 @@
+What I’ll Include in Your Web App:
+✅ Patient Data Entry – Age, Gender, Drug Name, Consultation Reports (PDF/Image Upload) ✅ AI-driven Predictions – Using Decision Trees, Random Forest, Gradient Boosting, Deep Learning ✅ Drug Effectiveness & Recommendation System – Based on historical ratings, interactions, and reactions ✅ NLP for PDF Reports – Extract key medical details automatically ✅ Dietary Guidance Based on Region – Personalized recommendations ✅ Dashboard with Interactive Charts & Graphs – Visual trends in patient health, drug response, and diabetes risk
+
+Tech Stack:
